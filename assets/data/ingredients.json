@@ -1,0 +1,787 @@
+[
+  {
+    "id": "cebolla",
+    "name": "Cebolla",
+    "synonyms": [
+      "cebollas"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "ajo",
+    "name": "Ajo",
+    "synonyms": [
+      "ajos",
+      "diente de ajo"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "tomate",
+    "name": "Tomate",
+    "synonyms": [
+      "tomates"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "aji-morron",
+    "name": "Ají morrón",
+    "synonyms": [
+      "ají",
+      "pimiento",
+      "ajíes"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "papa",
+    "name": "Papa",
+    "synonyms": [
+      "papas",
+      "patata"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "zanahoria",
+    "name": "Zanahoria",
+    "synonyms": [
+      "zanahorias"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "lechuga",
+    "name": "Lechuga",
+    "synonyms": [],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "pepino",
+    "name": "Pepino",
+    "synonyms": [
+      "pepinos"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "auyama",
+    "name": "Auyama",
+    "synonyms": [
+      "calabaza",
+      "zapallo"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "berenjena",
+    "name": "Berenjena",
+    "synonyms": [
+      "berenjenas"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "brocoli",
+    "name": "Brócoli",
+    "synonyms": [
+      "brocoli"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "repollo",
+    "name": "Repollo",
+    "synonyms": [
+      "col"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "platano-verde",
+    "name": "Plátano verde",
+    "synonyms": [
+      "plátanos verdes",
+      "platano"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "platano-maduro",
+    "name": "Plátano maduro",
+    "synonyms": [
+      "plátanos maduros",
+      "maduro"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "yuca",
+    "name": "Yuca",
+    "synonyms": [
+      "mandioca"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "batata",
+    "name": "Batata",
+    "synonyms": [
+      "camote",
+      "boniato"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "maiz",
+    "name": "Maíz",
+    "synonyms": [
+      "mazorca",
+      "elote",
+      "choclo"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "espinaca",
+    "name": "Espinaca",
+    "synonyms": [
+      "espinacas"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "champinones",
+    "name": "Champiñones",
+    "synonyms": [
+      "hongos",
+      "setas"
+    ],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "apio",
+    "name": "Apio",
+    "synonyms": [],
+    "category": "Verduras",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "aguacate",
+    "name": "Aguacate",
+    "synonyms": [
+      "palta"
+    ],
+    "category": "Frutas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "limon",
+    "name": "Limón",
+    "synonyms": [
+      "limones",
+      "lima"
+    ],
+    "category": "Frutas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "naranja",
+    "name": "Naranja",
+    "synonyms": [
+      "naranjas",
+      "naranja agria"
+    ],
+    "category": "Frutas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "guineo",
+    "name": "Guineo",
+    "synonyms": [
+      "banana",
+      "banano",
+      "cambur"
+    ],
+    "category": "Frutas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "pina",
+    "name": "Piña",
+    "synonyms": [
+      "anana"
+    ],
+    "category": "Frutas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "mango",
+    "name": "Mango",
+    "synonyms": [
+      "mangos"
+    ],
+    "category": "Frutas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "fresa",
+    "name": "Fresa",
+    "synonyms": [
+      "fresas",
+      "frutilla"
+    ],
+    "category": "Frutas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "chinola",
+    "name": "Chinola",
+    "synonyms": [
+      "maracuyá",
+      "parchita"
+    ],
+    "category": "Frutas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "manzana",
+    "name": "Manzana",
+    "synonyms": [
+      "manzanas"
+    ],
+    "category": "Frutas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "lechosa",
+    "name": "Lechosa",
+    "synonyms": [
+      "papaya"
+    ],
+    "category": "Frutas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "pechuga-de-pollo",
+    "name": "Pechuga de pollo",
+    "synonyms": [
+      "pechuga"
+    ],
+    "category": "Carnes y pescados",
+    "isAnimalProduct": true
+  },
+  {
+    "id": "pollo",
+    "name": "Pollo",
+    "synonyms": [
+      "pollo en piezas"
+    ],
+    "category": "Carnes y pescados",
+    "isAnimalProduct": true
+  },
+  {
+    "id": "carne-molida",
+    "name": "Carne molida",
+    "synonyms": [
+      "carne picada"
+    ],
+    "category": "Carnes y pescados",
+    "isAnimalProduct": true
+  },
+  {
+    "id": "carne-de-res",
+    "name": "Carne de res",
+    "synonyms": [
+      "res",
+      "bistec"
+    ],
+    "category": "Carnes y pescados",
+    "isAnimalProduct": true
+  },
+  {
+    "id": "cerdo",
+    "name": "Cerdo",
+    "synonyms": [
+      "puerco",
+      "masita de cerdo"
+    ],
+    "category": "Carnes y pescados",
+    "isAnimalProduct": true
+  },
+  {
+    "id": "chuleta",
+    "name": "Chuleta",
+    "synonyms": [
+      "chuletas",
+      "chuleta de cerdo"
+    ],
+    "category": "Carnes y pescados",
+    "isAnimalProduct": true
+  },
+  {
+    "id": "salami",
+    "name": "Salami",
+    "synonyms": [
+      "salchichón"
+    ],
+    "category": "Carnes y pescados",
+    "isAnimalProduct": true
+  },
+  {
+    "id": "jamon",
+    "name": "Jamón",
+    "synonyms": [
+      "jamon"
+    ],
+    "category": "Carnes y pescados",
+    "isAnimalProduct": true
+  },
+  {
+    "id": "salchicha",
+    "name": "Salchicha",
+    "synonyms": [
+      "salchichas",
+      "hot dog"
+    ],
+    "category": "Carnes y pescados",
+    "isAnimalProduct": true
+  },
+  {
+    "id": "atun",
+    "name": "Atún",
+    "synonyms": [
+      "atun en lata"
+    ],
+    "category": "Carnes y pescados",
+    "isAnimalProduct": true
+  },
+  {
+    "id": "bacalao",
+    "name": "Bacalao",
+    "synonyms": [],
+    "category": "Carnes y pescados",
+    "isAnimalProduct": true
+  },
+  {
+    "id": "camarones",
+    "name": "Camarones",
+    "synonyms": [
+      "camarón",
+      "gambas"
+    ],
+    "category": "Carnes y pescados",
+    "isAnimalProduct": true
+  },
+  {
+    "id": "pescado",
+    "name": "Pescado",
+    "synonyms": [
+      "filete de pescado"
+    ],
+    "category": "Carnes y pescados",
+    "isAnimalProduct": true
+  },
+  {
+    "id": "huevo",
+    "name": "Huevo",
+    "synonyms": [
+      "huevos"
+    ],
+    "category": "Lácteos y huevos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "leche",
+    "name": "Leche",
+    "synonyms": [],
+    "category": "Lácteos y huevos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "queso",
+    "name": "Queso",
+    "synonyms": [
+      "queso blanco",
+      "queso de freír"
+    ],
+    "category": "Lácteos y huevos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "mantequilla",
+    "name": "Mantequilla",
+    "synonyms": [
+      "margarina"
+    ],
+    "category": "Lácteos y huevos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "crema-de-leche",
+    "name": "Crema de leche",
+    "synonyms": [
+      "nata"
+    ],
+    "category": "Lácteos y huevos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "yogur",
+    "name": "Yogur",
+    "synonyms": [
+      "yogurt"
+    ],
+    "category": "Lácteos y huevos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "leche-evaporada",
+    "name": "Leche evaporada",
+    "synonyms": [],
+    "category": "Lácteos y huevos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "leche-condensada",
+    "name": "Leche condensada",
+    "synonyms": [],
+    "category": "Lácteos y huevos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "arroz",
+    "name": "Arroz",
+    "synonyms": [],
+    "category": "Granos y pastas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "habichuelas-rojas",
+    "name": "Habichuelas rojas",
+    "synonyms": [
+      "frijoles rojos",
+      "habichuelas"
+    ],
+    "category": "Granos y pastas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "habichuelas-negras",
+    "name": "Habichuelas negras",
+    "synonyms": [
+      "frijoles negros"
+    ],
+    "category": "Granos y pastas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "gandules",
+    "name": "Gandules",
+    "synonyms": [
+      "guandules",
+      "guandú"
+    ],
+    "category": "Granos y pastas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "lentejas",
+    "name": "Lentejas",
+    "synonyms": [],
+    "category": "Granos y pastas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "garbanzos",
+    "name": "Garbanzos",
+    "synonyms": [],
+    "category": "Granos y pastas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "espaguetis",
+    "name": "Espaguetis",
+    "synonyms": [
+      "espagueti",
+      "pasta",
+      "spaghetti"
+    ],
+    "category": "Granos y pastas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "coditos",
+    "name": "Coditos",
+    "synonyms": [
+      "macarrones",
+      "pasta corta"
+    ],
+    "category": "Granos y pastas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "pan",
+    "name": "Pan",
+    "synonyms": [
+      "pan de agua",
+      "pan de molde"
+    ],
+    "category": "Granos y pastas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "harina-de-trigo",
+    "name": "Harina de trigo",
+    "synonyms": [
+      "harina"
+    ],
+    "category": "Granos y pastas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "avena",
+    "name": "Avena",
+    "synonyms": [],
+    "category": "Granos y pastas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "harina-de-maiz",
+    "name": "Harina de maíz",
+    "synonyms": [
+      "maicena amarilla"
+    ],
+    "category": "Granos y pastas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "tortillas",
+    "name": "Tortillas",
+    "synonyms": [
+      "tortillas de trigo"
+    ],
+    "category": "Granos y pastas",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "aceite",
+    "name": "Aceite",
+    "synonyms": [
+      "aceite vegetal",
+      "aceite de oliva"
+    ],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "agua",
+    "name": "Agua",
+    "synonyms": [],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "azucar",
+    "name": "Azúcar",
+    "synonyms": [],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "salsa-de-tomate",
+    "name": "Salsa de tomate",
+    "synonyms": [],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "pasta-de-tomate",
+    "name": "Pasta de tomate",
+    "synonyms": [
+      "concentrado de tomate"
+    ],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "vinagre",
+    "name": "Vinagre",
+    "synonyms": [],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "aceitunas",
+    "name": "Aceitunas",
+    "synonyms": [
+      "olivas"
+    ],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "maicena",
+    "name": "Maicena",
+    "synonyms": [
+      "fécula de maíz"
+    ],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "polvo-de-hornear",
+    "name": "Polvo de hornear",
+    "synonyms": [
+      "levadura química"
+    ],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "mayonesa",
+    "name": "Mayonesa",
+    "synonyms": [],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "ketchup",
+    "name": "Kétchup",
+    "synonyms": [
+      "catsup"
+    ],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "salsa-de-soya",
+    "name": "Salsa de soya",
+    "synonyms": [
+      "salsa china",
+      "soja"
+    ],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "leche-de-coco",
+    "name": "Leche de coco",
+    "synonyms": [
+      "coco"
+    ],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "miel",
+    "name": "Miel",
+    "synonyms": [],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "vainilla",
+    "name": "Vainilla",
+    "synonyms": [
+      "esencia de vainilla"
+    ],
+    "category": "Despensa",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "sal",
+    "name": "Sal",
+    "synonyms": [],
+    "category": "Condimentos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "pimienta",
+    "name": "Pimienta",
+    "synonyms": [
+      "pimienta negra"
+    ],
+    "category": "Condimentos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "oregano",
+    "name": "Orégano",
+    "synonyms": [
+      "oregano"
+    ],
+    "category": "Condimentos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "comino",
+    "name": "Comino",
+    "synonyms": [],
+    "category": "Condimentos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "canela",
+    "name": "Canela",
+    "synonyms": [],
+    "category": "Condimentos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "cilantro",
+    "name": "Cilantro",
+    "synonyms": [
+      "cilantrico",
+      "culantro"
+    ],
+    "category": "Condimentos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "perejil",
+    "name": "Perejil",
+    "synonyms": [],
+    "category": "Condimentos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "sazon",
+    "name": "Sazón",
+    "synonyms": [
+      "sazón completo",
+      "sazonador"
+    ],
+    "category": "Condimentos",
+    "isAnimalProduct": false
+  },
+  {
+    "id": "laurel",
+    "name": "Laurel",
+    "synonyms": [
+      "hoja de laurel"
+    ],
+    "category": "Condimentos",
+    "isAnimalProduct": false
+  }
+]

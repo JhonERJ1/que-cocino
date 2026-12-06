@@ -1,0 +1,3028 @@
+[
+  {
+    "id": "tortilla-de-papa",
+    "title": "Tortilla de papa",
+    "prepTimeMin": 25,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "huevo",
+        "quantity": "4",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "papa",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": true
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "4",
+        "unit": "cucharadas",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Pelar y cortar las papas en láminas finas.",
+      "Freír las papas (y la cebolla, si la usas) en aceite a fuego medio hasta que estén blandas.",
+      "Batir los huevos con la sal y mezclar con las papas escurridas.",
+      "Cocinar la mezcla en un sartén con un poco de aceite a fuego bajo.",
+      "Dar vuelta con ayuda de un plato y dorar del otro lado."
+    ]
+  },
+  {
+    "id": "huevos-revueltos",
+    "title": "Huevos revueltos",
+    "prepTimeMin": 10,
+    "servings": 1,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "huevo",
+        "quantity": "3",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "mantequilla",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": false
+      },
+      {
+        "ingredientId": "leche",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": true
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Batir los huevos con la sal (y la leche, si la usas).",
+      "Derretir la mantequilla en un sartén a fuego bajo.",
+      "Agregar los huevos y remover suavemente hasta que cuajen.",
+      "Servir de inmediato."
+    ]
+  },
+  {
+    "id": "mangu",
+    "title": "Mangú",
+    "prepTimeMin": 25,
+    "servings": 3,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "platano-verde",
+        "quantity": "3",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "vinagre",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "mantequilla",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "1",
+        "unit": "litro",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Pelar los plátanos, cortarlos en trozos y hervirlos en agua con sal hasta que estén blandos.",
+      "Cortar la cebolla en aros y sofreírla en aceite con el vinagre.",
+      "Majar los plátanos con un poco del agua de cocción (y la mantequilla) hasta obtener un puré suave.",
+      "Servir el mangú cubierto con la cebolla."
+    ]
+  },
+  {
+    "id": "los-tres-golpes",
+    "title": "Los tres golpes",
+    "prepTimeMin": 35,
+    "servings": 3,
+    "difficulty": "Media",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "platano-verde",
+        "quantity": "3",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "salami",
+        "quantity": "250",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "queso",
+        "quantity": "200",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "huevo",
+        "quantity": "3",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "vinagre",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "1",
+        "unit": "litro",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Preparar el mangú: hervir los plátanos en agua con sal y majarlos.",
+      "Sofreír la cebolla en aros con vinagre y colocarla sobre el mangú.",
+      "Cortar el salami y el queso en rodajas y freírlos hasta dorar.",
+      "Freír los huevos.",
+      "Servir el mangú con el salami, el queso y los huevos."
+    ]
+  },
+  {
+    "id": "arroz-blanco",
+    "title": "Arroz blanco",
+    "prepTimeMin": 30,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "arroz",
+        "quantity": "2",
+        "unit": "tazas",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "3",
+        "unit": "tazas",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Lavar el arroz hasta que el agua salga clara.",
+      "Hervir el agua con la sal y el aceite.",
+      "Agregar el arroz y cocinar a fuego medio hasta que se seque el agua.",
+      "Tapar, bajar el fuego al mínimo y cocinar 15 minutos más."
+    ]
+  },
+  {
+    "id": "habichuelas-guisadas",
+    "title": "Habichuelas guisadas",
+    "prepTimeMin": 45,
+    "servings": 6,
+    "difficulty": "Media",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "habichuelas-rojas",
+        "quantity": "2",
+        "unit": "tazas cocidas",
+        "optional": false
+      },
+      {
+        "ingredientId": "auyama",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "aji-morron",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "cilantro",
+        "quantity": "1",
+        "unit": "ramito",
+        "optional": false
+      },
+      {
+        "ingredientId": "pasta-de-tomate",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": false
+      },
+      {
+        "ingredientId": "sazon",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "2",
+        "unit": "tazas",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Sofreír en aceite la cebolla, el ajo y el ají picados.",
+      "Agregar la pasta de tomate y el sazón y remover un minuto.",
+      "Añadir las habichuelas, la auyama en cubos y el agua.",
+      "Cocinar a fuego medio hasta que la auyama se deshaga y espese el caldo.",
+      "Agregar el cilantro y ajustar la sal."
+    ]
+  },
+  {
+    "id": "moro-de-guandules",
+    "title": "Moro de guandules",
+    "prepTimeMin": 45,
+    "servings": 6,
+    "difficulty": "Media",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "arroz",
+        "quantity": "2",
+        "unit": "tazas",
+        "optional": false
+      },
+      {
+        "ingredientId": "gandules",
+        "quantity": "1",
+        "unit": "taza cocida",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "aji-morron",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "cilantro",
+        "quantity": "1",
+        "unit": "ramito",
+        "optional": false
+      },
+      {
+        "ingredientId": "pasta-de-tomate",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceitunas",
+        "quantity": "8",
+        "unit": "unidades",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "3",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "3",
+        "unit": "tazas",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Sofreír en aceite la cebolla, el ajo, el ají y el cilantro.",
+      "Agregar la pasta de tomate, los gandules y las aceitunas.",
+      "Añadir el agua con la sal y dejar hervir.",
+      "Agregar el arroz lavado y cocinar hasta que se seque el agua.",
+      "Tapar y cocinar a fuego bajo 15 minutos."
+    ]
+  },
+  {
+    "id": "pollo-guisado",
+    "title": "Pollo guisado",
+    "prepTimeMin": 50,
+    "servings": 4,
+    "difficulty": "Media",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "pollo",
+        "quantity": "1",
+        "unit": "kg",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "3",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "aji-morron",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "tomate",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "oregano",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "limon",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "pasta-de-tomate",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": false
+      },
+      {
+        "ingredientId": "azucar",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "3",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Lavar el pollo con limón y sazonarlo con ajo, orégano y sal.",
+      "Dorar el azúcar en el aceite caliente (opcional) y sellar el pollo.",
+      "Agregar la cebolla, el ají y el tomate picados.",
+      "Añadir la pasta de tomate y el agua.",
+      "Tapar y cocinar a fuego medio unos 30 minutos hasta que el pollo esté tierno."
+    ]
+  },
+  {
+    "id": "pechuga-a-la-plancha",
+    "title": "Pechuga a la plancha",
+    "prepTimeMin": 20,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "pechuga-de-pollo",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "limon",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "oregano",
+        "quantity": "1/2",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "pimienta",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Abrir las pechugas en filetes finos.",
+      "Sazonar con ajo machacado, limón, orégano, pimienta y sal.",
+      "Calentar un sartén con un poco de aceite.",
+      "Cocinar los filetes 4 a 5 minutos por lado hasta dorar."
+    ]
+  },
+  {
+    "id": "espaguetis-con-salsa-de-tomate",
+    "title": "Espaguetis con salsa de tomate",
+    "prepTimeMin": 25,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "espaguetis",
+        "quantity": "400",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "salsa-de-tomate",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "oregano",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "queso",
+        "quantity": "1/2",
+        "unit": "taza rallado",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "3",
+        "unit": "litros",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Hervir los espaguetis en agua con sal hasta que estén al dente.",
+      "Sofreír la cebolla y el ajo picados en aceite.",
+      "Agregar la salsa de tomate y el orégano y cocinar 10 minutos.",
+      "Mezclar la pasta con la salsa y servir con queso."
+    ]
+  },
+  {
+    "id": "espaguetis-con-salami",
+    "title": "Espaguetis a la dominicana",
+    "prepTimeMin": 30,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "espaguetis",
+        "quantity": "400",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "salami",
+        "quantity": "200",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "salsa-de-tomate",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "aji-morron",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "queso",
+        "quantity": "1/2",
+        "unit": "taza rallado",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "3",
+        "unit": "litros",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Hervir los espaguetis en agua con sal.",
+      "Dorar el salami en cubos con un poco de aceite.",
+      "Agregar la cebolla, el ají y el ajo y sofreír.",
+      "Añadir la salsa de tomate y cocinar 5 minutos.",
+      "Mezclar con la pasta escurrida y servir con queso."
+    ]
+  },
+  {
+    "id": "locrio-de-pollo",
+    "title": "Locrio de pollo",
+    "prepTimeMin": 60,
+    "servings": 6,
+    "difficulty": "Media",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "arroz",
+        "quantity": "2",
+        "unit": "tazas",
+        "optional": false
+      },
+      {
+        "ingredientId": "pollo",
+        "quantity": "1",
+        "unit": "kg",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "3",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "aji-morron",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "pasta-de-tomate",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "oregano",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "sazon",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "3",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "3",
+        "unit": "tazas",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Sazonar el pollo con ajo, orégano, sazón y sal.",
+      "Dorar el pollo en aceite y agregar cebolla y ají.",
+      "Añadir la pasta de tomate y el agua y dejar hervir.",
+      "Agregar el arroz lavado y cocinar hasta que se seque.",
+      "Tapar y cocinar a fuego bajo 15 minutos."
+    ]
+  },
+  {
+    "id": "sancocho",
+    "title": "Sancocho",
+    "prepTimeMin": 120,
+    "servings": 8,
+    "difficulty": "Difícil",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "carne-de-res",
+        "quantity": "500",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "pollo",
+        "quantity": "500",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "platano-verde",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "yuca",
+        "quantity": "500",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "auyama",
+        "quantity": "300",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "maiz",
+        "quantity": "2",
+        "unit": "mazorcas",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "4",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "cilantro",
+        "quantity": "1",
+        "unit": "ramito",
+        "optional": false
+      },
+      {
+        "ingredientId": "oregano",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "limon",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "2",
+        "unit": "cucharaditas",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "3",
+        "unit": "litros",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Sazonar las carnes con ajo, orégano, cilantro y sal.",
+      "Sofreír las carnes en aceite con la cebolla.",
+      "Agregar el agua y cocinar 40 minutos.",
+      "Añadir la auyama, la yuca, el maíz y el plátano en trozos.",
+      "Cocinar hasta que todo esté blando y el caldo espese.",
+      "Servir caliente con limón."
+    ]
+  },
+  {
+    "id": "ensalada-verde",
+    "title": "Ensalada verde",
+    "prepTimeMin": 10,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "lechuga",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "tomate",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "pepino",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1/2",
+        "unit": "unidad",
+        "optional": true
+      },
+      {
+        "ingredientId": "vinagre",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Lavar y cortar la lechuga, el tomate y el pepino.",
+      "Agregar la cebolla en aros finos.",
+      "Aliñar con aceite, vinagre y sal justo antes de servir."
+    ]
+  },
+  {
+    "id": "ensalada-rusa",
+    "title": "Ensalada rusa",
+    "prepTimeMin": 35,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "papa",
+        "quantity": "4",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "zanahoria",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "huevo",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "mayonesa",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1/2",
+        "unit": "unidad",
+        "optional": true
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "2",
+        "unit": "litros",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Pelar y cortar en cubos las papas y las zanahorias.",
+      "Hervirlas en agua con sal hasta que estén blandas.",
+      "Hervir los huevos 10 minutos y picarlos.",
+      "Mezclar todo con la mayonesa y la cebolla picada.",
+      "Refrigerar antes de servir."
+    ]
+  },
+  {
+    "id": "guacamole",
+    "title": "Guacamole",
+    "prepTimeMin": 10,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "aguacate",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "tomate",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1/2",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "limon",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "cilantro",
+        "quantity": "1",
+        "unit": "ramito",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Majar la pulpa de los aguacates con un tenedor.",
+      "Picar finamente el tomate, la cebolla y el cilantro.",
+      "Mezclar todo con el jugo de limón y la sal."
+    ]
+  },
+  {
+    "id": "arroz-frito",
+    "title": "Arroz frito",
+    "prepTimeMin": 25,
+    "servings": 3,
+    "difficulty": "Fácil",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "arroz",
+        "quantity": "3",
+        "unit": "tazas cocido",
+        "optional": false
+      },
+      {
+        "ingredientId": "huevo",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "zanahoria",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "salsa-de-soya",
+        "quantity": "3",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "jamon",
+        "quantity": "100",
+        "unit": "g",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Batir los huevos y hacer una tortilla fina; cortarla en tiras.",
+      "Sofreír en aceite la cebolla y la zanahoria picadas.",
+      "Agregar el jamón en cubos y el arroz cocido.",
+      "Añadir la salsa de soya y la tortilla y saltear a fuego alto."
+    ]
+  },
+  {
+    "id": "carne-molida-guisada",
+    "title": "Carne molida guisada",
+    "prepTimeMin": 30,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "carne-molida",
+        "quantity": "500",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "aji-morron",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "tomate",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "pasta-de-tomate",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": false
+      },
+      {
+        "ingredientId": "oregano",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Sofreír en aceite la cebolla, el ajo y el ají picados.",
+      "Agregar la carne molida y cocinar hasta que cambie de color.",
+      "Añadir el tomate picado, la pasta de tomate, el orégano y la sal.",
+      "Cocinar a fuego bajo 15 minutos."
+    ]
+  },
+  {
+    "id": "tacos-de-carne",
+    "title": "Tacos de carne",
+    "prepTimeMin": 30,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "tortillas",
+        "quantity": "8",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "carne-molida",
+        "quantity": "500",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "lechuga",
+        "quantity": "1/2",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "tomate",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "comino",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "queso",
+        "quantity": "1/2",
+        "unit": "taza rallado",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cocinar la carne molida en aceite con la mitad de la cebolla, el comino y la sal.",
+      "Picar la lechuga, el tomate y el resto de la cebolla.",
+      "Calentar las tortillas en un sartén.",
+      "Rellenar las tortillas con la carne, los vegetales y el queso."
+    ]
+  },
+  {
+    "id": "pescado-al-horno",
+    "title": "Pescado al horno",
+    "prepTimeMin": 30,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "pescado",
+        "quantity": "2",
+        "unit": "filetes",
+        "optional": false
+      },
+      {
+        "ingredientId": "limon",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "perejil",
+        "quantity": "1",
+        "unit": "ramito",
+        "optional": false
+      },
+      {
+        "ingredientId": "mantequilla",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "pimienta",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Precalentar el horno a 200 °C.",
+      "Sazonar el pescado con limón, ajo, pimienta y sal.",
+      "Colocar en una bandeja con trocitos de mantequilla y perejil.",
+      "Hornear 15 a 20 minutos."
+    ]
+  },
+  {
+    "id": "camarones-al-ajillo",
+    "title": "Camarones al ajillo",
+    "prepTimeMin": 20,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "camarones",
+        "quantity": "400",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "5",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "perejil",
+        "quantity": "1",
+        "unit": "ramito",
+        "optional": false
+      },
+      {
+        "ingredientId": "limon",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "mantequilla",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "3",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Laminar el ajo y dorarlo suavemente en el aceite.",
+      "Agregar los camarones limpios y la sal.",
+      "Cocinar 2 a 3 minutos por lado.",
+      "Terminar con mantequilla, perejil picado y jugo de limón."
+    ]
+  },
+  {
+    "id": "bacalao-guisado",
+    "title": "Bacalao guisado",
+    "prepTimeMin": 50,
+    "servings": 4,
+    "difficulty": "Media",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "bacalao",
+        "quantity": "500",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "tomate",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "aji-morron",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "pasta-de-tomate",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "3",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Desalar el bacalao remojándolo y hirviéndolo; desmenuzarlo.",
+      "Sofreír en aceite la cebolla, el ajo y el ají.",
+      "Agregar el tomate picado y la pasta de tomate.",
+      "Añadir el bacalao y el agua y cocinar 15 minutos."
+    ]
+  },
+  {
+    "id": "ensalada-de-atun",
+    "title": "Ensalada de atún",
+    "prepTimeMin": 10,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "atun",
+        "quantity": "1",
+        "unit": "lata",
+        "optional": false
+      },
+      {
+        "ingredientId": "mayonesa",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1/2",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "tomate",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "limon",
+        "quantity": "1/2",
+        "unit": "unidad",
+        "optional": true
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Escurrir el atún.",
+      "Picar finamente la cebolla y el tomate.",
+      "Mezclar todo con la mayonesa, el limón y la sal."
+    ]
+  },
+  {
+    "id": "sandwich-de-jamon-y-queso",
+    "title": "Sándwich de jamón y queso",
+    "prepTimeMin": 10,
+    "servings": 1,
+    "difficulty": "Fácil",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "pan",
+        "quantity": "2",
+        "unit": "rebanadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "jamon",
+        "quantity": "2",
+        "unit": "lonchas",
+        "optional": false
+      },
+      {
+        "ingredientId": "queso",
+        "quantity": "2",
+        "unit": "lonchas",
+        "optional": false
+      },
+      {
+        "ingredientId": "mantequilla",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Untar el pan con mantequilla.",
+      "Colocar el jamón y el queso entre las rebanadas.",
+      "Tostar en un sartén por ambos lados hasta que el queso se derrita."
+    ]
+  },
+  {
+    "id": "tostadas-francesas",
+    "title": "Tostadas francesas",
+    "prepTimeMin": 15,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "pan",
+        "quantity": "4",
+        "unit": "rebanadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "huevo",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "leche",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "canela",
+        "quantity": "1/2",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "azucar",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": false
+      },
+      {
+        "ingredientId": "vainilla",
+        "quantity": "1/2",
+        "unit": "cucharadita",
+        "optional": true
+      },
+      {
+        "ingredientId": "mantequilla",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Batir los huevos con la leche, la canela, el azúcar y la vainilla.",
+      "Pasar las rebanadas de pan por la mezcla.",
+      "Dorarlas en un sartén con mantequilla por ambos lados."
+    ]
+  },
+  {
+    "id": "panqueques",
+    "title": "Panqueques",
+    "prepTimeMin": 25,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "harina-de-trigo",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "huevo",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "leche",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "azucar",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "polvo-de-hornear",
+        "quantity": "2",
+        "unit": "cucharaditas",
+        "optional": false
+      },
+      {
+        "ingredientId": "mantequilla",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "vainilla",
+        "quantity": "1/2",
+        "unit": "cucharadita",
+        "optional": true
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Mezclar la harina, el azúcar, el polvo de hornear y la sal.",
+      "Agregar el huevo, la leche, la vainilla y la mantequilla derretida.",
+      "Batir hasta obtener una mezcla sin grumos.",
+      "Cocinar porciones en un sartén caliente hasta que salgan burbujas y voltear."
+    ]
+  },
+  {
+    "id": "avena-con-leche",
+    "title": "Avena con leche",
+    "prepTimeMin": 15,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "avena",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "leche",
+        "quantity": "2",
+        "unit": "tazas",
+        "optional": false
+      },
+      {
+        "ingredientId": "canela",
+        "quantity": "1",
+        "unit": "raja",
+        "optional": false
+      },
+      {
+        "ingredientId": "azucar",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "vainilla",
+        "quantity": "1/2",
+        "unit": "cucharadita",
+        "optional": true
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Hervir el agua con la canela y la sal.",
+      "Agregar la avena y cocinar 3 minutos.",
+      "Añadir la leche, el azúcar y la vainilla.",
+      "Cocinar a fuego bajo hasta que espese, removiendo siempre."
+    ]
+  },
+  {
+    "id": "lentejas-guisadas",
+    "title": "Lentejas guisadas",
+    "prepTimeMin": 45,
+    "servings": 4,
+    "difficulty": "Media",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "lentejas",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "zanahoria",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "papa",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "tomate",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "comino",
+        "quantity": "1/2",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "4",
+        "unit": "tazas",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Lavar las lentejas.",
+      "Sofreír en aceite la cebolla, el ajo y el tomate picados.",
+      "Agregar las lentejas, la zanahoria y la papa en cubos, el comino y el agua.",
+      "Cocinar a fuego medio 30 minutos hasta que estén tiernas.",
+      "Ajustar la sal."
+    ]
+  },
+  {
+    "id": "garbanzos-guisados",
+    "title": "Garbanzos guisados",
+    "prepTimeMin": 40,
+    "servings": 4,
+    "difficulty": "Media",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "garbanzos",
+        "quantity": "2",
+        "unit": "tazas cocidos",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "aji-morron",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "pasta-de-tomate",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": false
+      },
+      {
+        "ingredientId": "cilantro",
+        "quantity": "1",
+        "unit": "ramito",
+        "optional": false
+      },
+      {
+        "ingredientId": "espinaca",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Sofreír en aceite la cebolla, el ajo y el ají picados.",
+      "Agregar la pasta de tomate y los garbanzos.",
+      "Añadir el agua y cocinar 15 minutos.",
+      "Agregar la espinaca y el cilantro al final y ajustar la sal."
+    ]
+  },
+  {
+    "id": "platanos-maduros-fritos",
+    "title": "Plátanos maduros fritos",
+    "prepTimeMin": 15,
+    "servings": 3,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "platano-maduro",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Pelar los plátanos y cortarlos en rodajas diagonales.",
+      "Freírlos en aceite caliente hasta que estén dorados.",
+      "Escurrir sobre papel absorbente."
+    ]
+  },
+  {
+    "id": "tostones",
+    "title": "Tostones",
+    "prepTimeMin": 20,
+    "servings": 3,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "platano-verde",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Pelar los plátanos y cortarlos en trozos gruesos.",
+      "Freírlos 3 minutos y sacarlos.",
+      "Aplastarlos con una tostonera o un plato.",
+      "Pasarlos por agua con sal y volver a freír hasta que estén crujientes."
+    ]
+  },
+  {
+    "id": "yuca-con-cebolla",
+    "title": "Yuca con cebolla",
+    "prepTimeMin": 35,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "yuca",
+        "quantity": "1",
+        "unit": "kg",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "vinagre",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "3",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "2",
+        "unit": "litros",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Pelar la yuca y hervirla en agua con sal hasta que esté blanda.",
+      "Sofreír la cebolla en aros con el aceite y el vinagre.",
+      "Servir la yuca cubierta con la cebolla."
+    ]
+  },
+  {
+    "id": "pure-de-papa",
+    "title": "Puré de papa",
+    "prepTimeMin": 30,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "papa",
+        "quantity": "1",
+        "unit": "kg",
+        "optional": false
+      },
+      {
+        "ingredientId": "mantequilla",
+        "quantity": "3",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "leche",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "pimienta",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": true
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "2",
+        "unit": "litros",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Pelar las papas y hervirlas en agua con sal.",
+      "Escurrirlas y majarlas en caliente.",
+      "Agregar la mantequilla y la leche tibia poco a poco.",
+      "Sazonar con pimienta y sal."
+    ]
+  },
+  {
+    "id": "crema-de-auyama",
+    "title": "Crema de auyama",
+    "prepTimeMin": 35,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "auyama",
+        "quantity": "700",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "crema-de-leche",
+        "quantity": "1/4",
+        "unit": "taza",
+        "optional": true
+      },
+      {
+        "ingredientId": "mantequilla",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": true
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "4",
+        "unit": "tazas",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Sofreír la cebolla y el ajo en la mantequilla.",
+      "Agregar la auyama en cubos y el agua.",
+      "Cocinar hasta que la auyama esté blanda.",
+      "Licuar hasta obtener una crema y agregar la crema de leche y la sal."
+    ]
+  },
+  {
+    "id": "pollo-al-horno",
+    "title": "Pollo al horno",
+    "prepTimeMin": 75,
+    "servings": 4,
+    "difficulty": "Media",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "pollo",
+        "quantity": "1.5",
+        "unit": "kg",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "4",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "limon",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "oregano",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "sazon",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Sazonar el pollo con ajo, limón, orégano, sazón, sal y aceite.",
+      "Dejar marinar al menos 30 minutos.",
+      "Hornear a 200 °C durante 45 minutos, volteando a la mitad."
+    ]
+  },
+  {
+    "id": "chuletas-fritas",
+    "title": "Chuletas fritas",
+    "prepTimeMin": 25,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "chuleta",
+        "quantity": "4",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "3",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "oregano",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "limon",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Sazonar las chuletas con ajo, orégano, limón y sal.",
+      "Calentar el aceite en un sartén.",
+      "Freír las chuletas 5 a 6 minutos por lado hasta dorar."
+    ]
+  },
+  {
+    "id": "bistec-encebollado",
+    "title": "Bistec encebollado",
+    "prepTimeMin": 35,
+    "servings": 4,
+    "difficulty": "Media",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "carne-de-res",
+        "quantity": "600",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "3",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "vinagre",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "oregano",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "pimienta",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "3",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Sazonar los bistecs con ajo, vinagre, orégano, pimienta y sal.",
+      "Sellarlos en aceite caliente por ambos lados.",
+      "Agregar la cebolla en aros y un chorrito de agua.",
+      "Tapar y cocinar 15 minutos a fuego bajo."
+    ]
+  },
+  {
+    "id": "berenjenas-guisadas",
+    "title": "Berenjenas guisadas",
+    "prepTimeMin": 30,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "berenjena",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "tomate",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "aji-morron",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "oregano",
+        "quantity": "1/2",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "3",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cortar las berenjenas en cubos.",
+      "Sofreír en aceite la cebolla, el ajo y el ají.",
+      "Agregar las berenjenas, el tomate picado, el orégano y la sal.",
+      "Tapar y cocinar 15 minutos hasta que estén blandas."
+    ]
+  },
+  {
+    "id": "omelette-de-vegetales",
+    "title": "Omelette de vegetales",
+    "prepTimeMin": 15,
+    "servings": 1,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "huevo",
+        "quantity": "3",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "tomate",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1/2",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "aji-morron",
+        "quantity": "1/2",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "espinaca",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": true
+      },
+      {
+        "ingredientId": "queso",
+        "quantity": "1/4",
+        "unit": "taza",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Picar los vegetales y sofreírlos en aceite.",
+      "Batir los huevos con la sal.",
+      "Verter los huevos sobre los vegetales y cocinar a fuego bajo.",
+      "Agregar el queso, doblar el omelette y servir."
+    ]
+  },
+  {
+    "id": "batida-de-lechosa",
+    "title": "Batida de lechosa",
+    "prepTimeMin": 10,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "lechosa",
+        "quantity": "2",
+        "unit": "tazas",
+        "optional": false
+      },
+      {
+        "ingredientId": "leche",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "azucar",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "leche-evaporada",
+        "quantity": "1/4",
+        "unit": "taza",
+        "optional": true
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Pelar la lechosa, quitar las semillas y cortarla en cubos.",
+      "Licuar con la leche, el agua, el azúcar y la leche evaporada.",
+      "Servir bien fría."
+    ]
+  },
+  {
+    "id": "habichuelas-con-dulce",
+    "title": "Habichuelas con dulce",
+    "prepTimeMin": 90,
+    "servings": 8,
+    "difficulty": "Difícil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "habichuelas-rojas",
+        "quantity": "2",
+        "unit": "tazas cocidas",
+        "optional": false
+      },
+      {
+        "ingredientId": "leche-evaporada",
+        "quantity": "1",
+        "unit": "lata",
+        "optional": false
+      },
+      {
+        "ingredientId": "leche-de-coco",
+        "quantity": "1",
+        "unit": "lata",
+        "optional": false
+      },
+      {
+        "ingredientId": "batata",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "azucar",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "canela",
+        "quantity": "2",
+        "unit": "rajas",
+        "optional": false
+      },
+      {
+        "ingredientId": "leche-condensada",
+        "quantity": "1/2",
+        "unit": "lata",
+        "optional": true
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "2",
+        "unit": "tazas",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Licuar las habichuelas con el agua y colar.",
+      "Cocinar el líquido con la canela y la batata en cubos.",
+      "Agregar la leche de coco, la leche evaporada, el azúcar y la sal.",
+      "Cocinar a fuego bajo, removiendo, hasta que la batata esté blanda y espese.",
+      "Servir frío."
+    ]
+  },
+  {
+    "id": "arroz-con-leche",
+    "title": "Arroz con leche",
+    "prepTimeMin": 45,
+    "servings": 6,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "arroz",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "leche",
+        "quantity": "4",
+        "unit": "tazas",
+        "optional": false
+      },
+      {
+        "ingredientId": "azucar",
+        "quantity": "3/4",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "canela",
+        "quantity": "2",
+        "unit": "rajas",
+        "optional": false
+      },
+      {
+        "ingredientId": "leche-evaporada",
+        "quantity": "1/2",
+        "unit": "lata",
+        "optional": true
+      },
+      {
+        "ingredientId": "vainilla",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": true
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "2",
+        "unit": "tazas",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Hervir el arroz en el agua con la canela y la sal hasta que se ablande.",
+      "Agregar la leche y cocinar a fuego bajo removiendo.",
+      "Añadir el azúcar, la leche evaporada y la vainilla.",
+      "Cocinar hasta que espese y servir con canela."
+    ]
+  },
+  {
+    "id": "salchichas-guisadas",
+    "title": "Salchichas guisadas",
+    "prepTimeMin": 25,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "salchicha",
+        "quantity": "8",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "aji-morron",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "salsa-de-tomate",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "oregano",
+        "quantity": "1/2",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cortar las salchichas en rodajas y dorarlas en aceite.",
+      "Agregar la cebolla, el ají y el ajo picados.",
+      "Añadir la salsa de tomate, el orégano y el agua.",
+      "Cocinar 10 minutos a fuego bajo."
+    ]
+  },
+  {
+    "id": "ensalada-de-coditos",
+    "title": "Ensalada de coditos",
+    "prepTimeMin": 25,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "coditos",
+        "quantity": "250",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "mayonesa",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "jamon",
+        "quantity": "150",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "zanahoria",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": true
+      },
+      {
+        "ingredientId": "maiz",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": true
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "2",
+        "unit": "litros",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Hervir los coditos en agua con sal y escurrirlos.",
+      "Cortar el jamón en cubos y rallar la zanahoria.",
+      "Mezclar todo con la mayonesa y el maíz.",
+      "Refrigerar antes de servir."
+    ]
+  },
+  {
+    "id": "ensalada-de-frutas",
+    "title": "Ensalada de frutas",
+    "prepTimeMin": 15,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "guineo",
+        "quantity": "2",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "manzana",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "pina",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "naranja",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "fresa",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": true
+      },
+      {
+        "ingredientId": "mango",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": true
+      },
+      {
+        "ingredientId": "miel",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Pelar y cortar todas las frutas en cubos.",
+      "Exprimir la naranja sobre las frutas.",
+      "Mezclar con la miel y servir fría."
+    ]
+  },
+  {
+    "id": "brocoli-salteado",
+    "title": "Brócoli salteado",
+    "prepTimeMin": 15,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "brocoli",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "salsa-de-soya",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cortar el brócoli en arbolitos.",
+      "Dorar el ajo laminado en el aceite.",
+      "Agregar el brócoli y saltear 5 minutos a fuego alto.",
+      "Añadir la salsa de soya o la sal y servir."
+    ]
+  },
+  {
+    "id": "champinones-al-ajillo",
+    "title": "Champiñones al ajillo",
+    "prepTimeMin": 15,
+    "servings": 2,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "champinones",
+        "quantity": "300",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "3",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "perejil",
+        "quantity": "1",
+        "unit": "ramito",
+        "optional": false
+      },
+      {
+        "ingredientId": "mantequilla",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "pizca",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Limpiar y laminar los champiñones.",
+      "Dorar el ajo en el aceite y la mantequilla.",
+      "Agregar los champiñones y cocinar hasta que suelten su agua.",
+      "Terminar con perejil picado y sal."
+    ]
+  },
+  {
+    "id": "jugo-de-chinola",
+    "title": "Jugo de chinola",
+    "prepTimeMin": 10,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "chinola",
+        "quantity": "4",
+        "unit": "unidades",
+        "optional": false
+      },
+      {
+        "ingredientId": "azucar",
+        "quantity": "1/2",
+        "unit": "taza",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "4",
+        "unit": "tazas",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Sacar la pulpa de las chinolas.",
+      "Licuarla brevemente con el agua.",
+      "Colar, endulzar al gusto y servir con hielo."
+    ]
+  },
+  {
+    "id": "repollo-guisado",
+    "title": "Repollo guisado",
+    "prepTimeMin": 25,
+    "servings": 4,
+    "difficulty": "Fácil",
+    "vegetarian": true,
+    "ingredients": [
+      {
+        "ingredientId": "repollo",
+        "quantity": "1/2",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "zanahoria",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "2",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "salsa-de-tomate",
+        "quantity": "1/4",
+        "unit": "taza",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cortar el repollo en tiras y rallar la zanahoria.",
+      "Sofreír la cebolla y el ajo en aceite.",
+      "Agregar el repollo, la zanahoria, la salsa de tomate y la sal.",
+      "Tapar y cocinar 10 minutos."
+    ]
+  },
+  {
+    "id": "cerdo-guisado",
+    "title": "Cerdo guisado",
+    "prepTimeMin": 60,
+    "servings": 4,
+    "difficulty": "Media",
+    "vegetarian": false,
+    "ingredients": [
+      {
+        "ingredientId": "cerdo",
+        "quantity": "800",
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "ingredientId": "cebolla",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "ajo",
+        "quantity": "3",
+        "unit": "dientes",
+        "optional": false
+      },
+      {
+        "ingredientId": "oregano",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "naranja",
+        "quantity": "1",
+        "unit": "unidad",
+        "optional": false
+      },
+      {
+        "ingredientId": "pasta-de-tomate",
+        "quantity": "1",
+        "unit": "cucharada",
+        "optional": false
+      },
+      {
+        "ingredientId": "sazon",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": true
+      },
+      {
+        "ingredientId": "aceite",
+        "quantity": "2",
+        "unit": "cucharadas",
+        "optional": false
+      },
+      {
+        "ingredientId": "sal",
+        "quantity": "1",
+        "unit": "cucharadita",
+        "optional": false
+      },
+      {
+        "ingredientId": "agua",
+        "quantity": "1",
+        "unit": "taza",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Sazonar el cerdo con ajo, orégano, jugo de naranja agria, sazón y sal.",
+      "Dorarlo en aceite caliente.",
+      "Agregar la cebolla, la pasta de tomate y el agua.",
+      "Tapar y cocinar a fuego bajo 40 minutos hasta que esté tierno."
+    ]
+  }
+]
