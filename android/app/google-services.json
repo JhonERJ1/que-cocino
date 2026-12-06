@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "459574388746",
+    "project_id": "que-cocino-e8eca",
+    "storage_bucket": "que-cocino-e8eca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459574388746:android:13eb00ef54d479211797f3",
+        "android_client_info": {
+          "package_name": "com.quecocino.que_cocino"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAq74olWGjx00GtKbM0ApymIaxl7Ow6hSE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
