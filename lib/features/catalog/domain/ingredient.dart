@@ -31,3 +31,32 @@ class Ingredient {
     'isAnimalProduct': isAnimalProduct,
   };
 }
+
+const _accents = {
+  'á': 'a',
+  'é': 'e',
+  'í': 'i',
+  'ó': 'o',
+  'ú': 'u',
+  'ü': 'u',
+  'ñ': 'n',
+};
+
+/// Lowercases [text] and removes Spanish accents, for searching.
+String normalizeText(String text) {
+  final lower = text.toLowerCase().trim();
+  final buffer = StringBuffer();
+  for (final char in lower.split('')) {
+    buffer.write(_accents[char] ?? char);
+  }
+  return buffer.toString();
+}
+
+extension IngredientSearch on Ingredient {
+  /// Whether [query] appears in the name or a synonym, ignoring accents/case.
+  bool matchesQuery(String query) {
+    final needle = normalizeText(query);
+    if (needle.isEmpty) return false;
+    return [name, ...synonyms].any((t) => normalizeText(t).contains(needle));
+  }
+}

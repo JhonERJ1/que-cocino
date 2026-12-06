@@ -19,3 +19,14 @@ const int minSearchLength = 2;
 /// Catalog asset paths.
 const String ingredientsAssetPath = 'assets/data/ingredients.json';
 const String recipesAssetPath = 'assets/data/recipes.json';
+
+/// Catalog categories, in the order they are shown in the pantry (RF-10).
+const List<String> ingredientCategories = [
+  'Verduras',
+  'Frutas',
+  'Carnes y pescados',
+  'Lácteos y huevos',
+  'Granos y pastas',
+  'Despensa',
+  'Condimentos',
+];
