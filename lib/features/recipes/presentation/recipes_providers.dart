@@ -6,6 +6,18 @@ import '../../pantry/data/pantry_repository.dart';
 import '../domain/recipe_match.dart';
 import '../domain/suggest_recipes.dart';
 
+/// "Solo vegetarianas" switch (RF-15).
+class OnlyVegetarianNotifier extends Notifier<bool> {
+  @override
+  bool build() => false;
+
+  void set(bool value) => state = value;
+}
+
+final onlyVegetarianProvider = NotifierProvider<OnlyVegetarianNotifier, bool>(
+  OnlyVegetarianNotifier.new,
+);
+
 final suggestionsProvider = FutureProvider<List<RecipeMatch>>((ref) async {
   final recipes = await ref.watch(recipesProvider.future);
   final ingredientsById = await ref.watch(ingredientsByIdProvider.future);
@@ -14,6 +26,7 @@ final suggestionsProvider = FutureProvider<List<RecipeMatch>>((ref) async {
     recipes: recipes,
     ingredientsById: ingredientsById,
     pantryIds: pantry.map((item) => item.ingredientId).toSet(),
+    onlyVegetarian: ref.watch(onlyVegetarianProvider),
   );
 });
 
