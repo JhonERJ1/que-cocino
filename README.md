@@ -79,7 +79,9 @@ cd que-cocino
 # 2. Instalar dependencias
 flutter pub get
 
-# 3. Conectar con Firebase (solo si no existe lib/firebase_options.dart)
+# 3. Conectar con Firebase (reemplaza el lib/firebase_options.dart de ejemplo)
+#    Antes: en la consola de Firebase activa Authentication > Correo/contraseña,
+#    crea Firestore Database y pega las reglas de firestore.rules
 dart pub global activate flutterfire_cli
 flutterfire configure
 
@@ -96,10 +98,10 @@ flutter test
 ### Generar el APK
 
 ```bash
-flutter build apk --release
+flutter build apk --release --split-per-abi
 ```
 
-El archivo queda en `build/app/outputs/flutter-apk/app-release.apk`.
+Se genera un APK por arquitectura en `build/app/outputs/flutter-apk/`. El que se instala en casi todos los teléfonos es `app-arm64-v8a-release.apk`.
 
 ## Modelo de datos en Firestore
 
