@@ -6,6 +6,7 @@ import '../../../core/widgets/error_view.dart';
 import '../../../core/widgets/loading_view.dart';
 import '../../catalog/data/catalog_repository.dart';
 import '../../catalog/domain/recipe.dart';
+import '../../favorites/presentation/favorite_button.dart';
 import '../../pantry/data/pantry_repository.dart';
 import 'recipes_providers.dart';
 
@@ -44,7 +45,10 @@ class _RecipeDetail extends ConsumerWidget {
     final available = {...ref.watch(pantryIdsProvider), ...basicIngredientIds};
     final ingredientsById = ref.watch(ingredientsByIdProvider).value ?? {};
     return Scaffold(
-      appBar: AppBar(title: Text(recipe.title)),
+      appBar: AppBar(
+        title: Text(recipe.title),
+        actions: [FavoriteButton(recipe: recipe)],
+      ),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
