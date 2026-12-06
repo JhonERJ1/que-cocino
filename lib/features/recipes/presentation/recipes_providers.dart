@@ -1,0 +1,30 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../../catalog/data/catalog_repository.dart';
+import '../../catalog/domain/recipe.dart';
+import '../../pantry/data/pantry_repository.dart';
+import '../domain/recipe_match.dart';
+import '../domain/suggest_recipes.dart';
+
+final suggestionsProvider = FutureProvider<List<RecipeMatch>>((ref) async {
+  final recipes = await ref.watch(recipesProvider.future);
+  final ingredientsById = await ref.watch(ingredientsByIdProvider.future);
+  final pantry = await ref.watch(pantryItemsProvider.future);
+  return suggestRecipes(
+    recipes: recipes,
+    ingredientsById: ingredientsById,
+    pantryIds: pantry.map((item) => item.ingredientId).toSet(),
+  );
+});
+
+/// Recipe by id, or null when it does not exist in the catalog.
+final recipeByIdProvider = FutureProvider.family<Recipe?, String>((
+  ref,
+  id,
+) async {
+  final recipes = await ref.watch(recipesProvider.future);
+  for (final recipe in recipes) {
+    if (recipe.id == id) return recipe;
+  }
+  return null;
+});
